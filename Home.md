@@ -8,5 +8,5 @@
 
 ## [📣&nbsp;&nbsp;Git_commit ,PR convention](https://github.com/jiwonHub/RunningMan/wiki/Running-Man-PR-convention)
 
-## [🤼‍♀️&nbsp;&nbsp;그라운드 룰]()
+## [🤼‍♀️&nbsp;&nbsp;그라운드 룰](https://github.com/jiwonHub/RunningMan/wiki/Running-Man-Ground-Rule)
 
